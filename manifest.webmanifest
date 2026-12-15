@@ -1,0 +1,13 @@
+{
+  "name": "Domani Reserve",
+  "short_name": "Domani",
+  "description": "Preconstruction condo concierge in Miami, Palm Beach and Dubai.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#03081e",
+  "icons": [
+    { "src": "/domani-preview/icon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "/domani-preview/apple-touch-icon.png", "type": "image/png", "sizes": "180x180" }
+  ]
+}

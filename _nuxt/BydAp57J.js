@@ -1,0 +1,1 @@
+import{e,o as c,c as t}from"./CAIFwmN1.js";const n={},_={class:"section-meta","aria-hidden":"true"};function o(s,a){return c(),t("div",_)}const i=Object.assign(e(n,[["render",o],["__scopeId","data-v-694c8c7d"]]),{__name:"UiSectionMeta"});export{i as _};
